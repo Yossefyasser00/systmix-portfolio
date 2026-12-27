@@ -36,25 +36,22 @@ export function Hero({ t, lang }) {
           <TechBadgeRow tooltips={t.hero.techTooltips} />
         </div>
 
-        {/* Right Column: Founders Portrait + Orbital Ring + Watermark */}
+        {/* Right Column: Glowing SYSTMIX Orbital Emblem */}
         <div className="hero-visual">
           <div className="hero-orbital-ring" aria-hidden="true">
             <span className="hero-orbital-dot" />
           </div>
-
-          <div className="hero-watermark" aria-hidden="true">
-            <SystmixLogo size={230} watermark />
-          </div>
-
+          <div className="hero-orbital-ring-inner" aria-hidden="true" />
           <div className="hero-blue-aura" aria-hidden="true" />
 
-          <div className="hero-founders-wrap">
-            <img
-              src="/images/founders-clean.png"
-              alt="SYSTMIX co-founders collaborating on a laptop"
-              className="hero-founders-img"
-              decoding="sync"
-            />
+          <div className="hero-emblem-core" aria-hidden="true">
+            <div className="hero-emblem-badge">
+              <SystmixLogo size={156} watermark />
+            </div>
+            <div className="hero-emblem-meta">
+              <span className="hero-emblem-dot" />
+              <span>SYSTEMS • WEB • AI • POS</span>
+            </div>
           </div>
         </div>
       </div>

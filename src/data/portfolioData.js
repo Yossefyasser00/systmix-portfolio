@@ -32,7 +32,7 @@ export const CONTENT = {
       metrics: [
         { value: '100', suffix: '%', label: 'Full-Stack Ownership' },
         { value: '24/7', suffix: '', label: 'Production Reliability' },
-        { value: '5', suffix: '+', label: 'Live Platforms & Systems' },
+        { value: '6', suffix: '+', label: 'Live Platforms & Systems' },
       ],
       pillars: [
         {
@@ -155,6 +155,30 @@ export const CONTENT = {
             'Instant subject search & matching engine connecting students with top university tutors in under 15 minutes.',
             'Supports live 1-on-1 explanations, sheet solving, academic workshops, and post-session follow-up quizzes.',
             'Built-in student points & rewards system, 100% money-back guarantee flow, and admin control panel.',
+          ],
+        },
+        {
+          id: 'rosae-boutique',
+          category: 'web',
+          categoryLabel: 'Luxury E-Commerce Store',
+          accessType: 'public',
+          liveUrl: 'https://rosae-seven.vercel.app',
+          domain: 'rosae-seven.vercel.app',
+          title: 'Rosaé — Luxury Flowers & Bouquets Boutique',
+          summary:
+            'Luxury boutique storefront for handcrafted rose arrangements and premium bouquets with nationwide delivery across Egypt.',
+          tech: ['React', 'Next.js', 'Tailwind CSS', 'Vercel'],
+          status: 'LIVE PUBLIC SITE',
+          images: [],
+          stats: [
+            { num: 'LIVE', lbl: 'rosae-seven.vercel.app' },
+            { num: 'Luxury', lbl: 'Boutique UX' },
+            { num: 'EG', lbl: 'Egypt Delivery' },
+          ],
+          highlights: [
+            'Refined luxury e-commerce presentation tailored for handcrafted floral arrangements and premium gifting.',
+            'Smooth browsing and ordering flow optimized for mobile shoppers and fast image delivery.',
+            'Production deployment on Vercel with responsive layout and clean storefront navigation.',
           ],
         },
         {
@@ -338,7 +362,7 @@ export const CONTENT = {
       metrics: [
         { value: '100', suffix: '%', label: 'تنفيذ Full-Stack كامل' },
         { value: '24/7', suffix: '', label: 'استقرار واعتمادية' },
-        { value: '5', suffix: '+', label: 'منصات وأنظمة فعلية' },
+        { value: '6', suffix: '+', label: 'منصات وأنظمة فعلية' },
       ],
       pillars: [
         {
@@ -461,6 +485,30 @@ export const CONTENT = {
             'محرك بحث ومطابقة فوري يرشح أفضل 3 مدرسين جامعيين معتمدين حسب المادة خلال أقل من 15 دقيقة.',
             'دعم الشرح المباشر وحل الشيتات (أونلاين أو في الجامعة)، وورش العمل، ومتابعة باختبار قصير بعد الجلسة.',
             'نظام نقاط ومكافآت للطلاب ولوحة إدارة شاملة (Admin & نشر الزنقة) وضمان استرداد 100%.',
+          ],
+        },
+        {
+          id: 'rosae-boutique',
+          category: 'web',
+          categoryLabel: 'متجر إلكتروني فاخر',
+          accessType: 'public',
+          liveUrl: 'https://rosae-seven.vercel.app',
+          domain: 'rosae-seven.vercel.app',
+          title: 'Rosaé — بوتيك الزهور والباقات الفاخرة',
+          summary:
+            'متجر إلكتروني فاخر لتنسيقات الورد الطبيعية والباقات المصممة يدوياً مع خدمة توصيل تغطي أنحاء مصر.',
+          tech: ['React', 'Next.js', 'Tailwind CSS', 'Vercel'],
+          status: 'موقع مباشر',
+          images: [],
+          stats: [
+            { num: 'LIVE', lbl: 'rosae-seven.vercel.app' },
+            { num: 'Luxury', lbl: 'تصميم فاخر' },
+            { num: 'EG', lbl: 'توصيل مصر' },
+          ],
+          highlights: [
+            'تجربة تسوق راقية تبرز باقات الورد والتنسيقات اليدوية بأسلوب بصري فاخر.',
+            'واجهة سريعة ومتجاوبة تسهل تصفح المنتجات وطلب الهدايا من الموبايل.',
+            'منصة منشورة على Vercel بأداء عالٍ وسرعة تحميل ممتازة.',
           ],
         },
         {
